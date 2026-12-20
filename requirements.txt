@@ -1,0 +1,9 @@
+numpy
+Pillow
+scipy
+pyautogui
+pygetwindow
+dxcam
+vosk
+sounddevice
+pywin32

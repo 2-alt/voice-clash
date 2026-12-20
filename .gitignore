@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+model/
+cards/
+troops/
+battles/
+troop_crops/
+calibration.json
+_debug_*.png
+_slot_preview.png
+cr_window.png
