@@ -10,6 +10,7 @@ flowchart LR
   F[Screen capture] --> G[Badge detection and tracking] --> H[Example-based recognition] --> I[Speech feedback]
   F --> D
 ```
+<img width="470" height="812" alt="Screenshot 2026-11-23 151916" src="https://github.com/user-attachments/assets/7a293df4-b837-42ad-b1c7-34fa439fb204" />
 
 ## Engineering implementation
 
